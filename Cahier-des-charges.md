@@ -18,6 +18,7 @@ Dans un deuxième temps, certains paramètres du véhicule pourront être adapta
     * HUD
     * Son avec [FMOD](https://www.fmod.com/)
 * Menu principal
+* Support manette
 
 ### Avancés
 * Paramètrage du véhicule et visionneur de modification
@@ -25,4 +26,3 @@ Dans un deuxième temps, certains paramètres du véhicule pourront être adapta
 * Traction, propulsion et 4 roues motrices
 * Particules
 * ABS/ESP
-* Support manette
