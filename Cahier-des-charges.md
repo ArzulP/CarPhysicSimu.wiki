@@ -25,3 +25,4 @@ Dans un deuxième temps, certains paramètres du véhicule pourront être adapta
 * Traction, propulsion et 4 roues motrices
 * Particules
 * ABS/ESP
+* Support manette
