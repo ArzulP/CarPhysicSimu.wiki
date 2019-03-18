@@ -14,6 +14,7 @@ Dans un deuxième temps, certains paramètres du véhicule pourront être adapta
     * Accélération/déccélération
     * Dérapage selon la friction
     * Centre de gravité et momentum du véhicule
+    * Système de frein
 * Feedback du véhicule
     * HUD
     * Son avec [FMOD](https://www.fmod.com/)
@@ -21,9 +22,12 @@ Dans un deuxième temps, certains paramètres du véhicule pourront être adapta
 * Support manette
 
 ### Avancés
+* Créer différent type de terrains(boue, givre, etc)
 * Paramètrage du véhicule et visionneur de modification
 * Terrain 3D
 * Traction, propulsion et 4 roues motrices
+* Différentier frein et frein à main
 * Particules
 * ABS/ESP
 * Simulation boîte de vitesse
+
