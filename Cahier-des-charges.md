@@ -17,8 +17,6 @@ Dans un deuxième temps, certains paramètres du véhicule pourront être adapta
     * Système de frein
 * Feedback du véhicule
     * HUD
-    * Son avec [FMOD](https://www.fmod.com/)
-* Menu principal
 * Support manette
 
 ### Avancés
